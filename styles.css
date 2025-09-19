@@ -362,4 +362,10 @@ a:hover {
   .reset-btn {
     margin-top: 7rem;
   }
+  .dollar-sign {
+    font-size: 3rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 4.4375rem;
+  }
 }
